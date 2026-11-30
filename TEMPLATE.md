@@ -53,7 +53,7 @@ Estimated cost: ≈ $2-3/month. Minimum plan: Trial/Free (fits 0.5 GB).
 - [x] Anonymous `/` → 307 to sign-in; anonymous `/api/services` → 307.
 - [x] Wrong password → 401; generated password → signed in, dashboard 200 (example config written to the volume).
 - [x] `HOMEPAGE_AUTH_PASSWORD=abc` (8.29): deploy SUCCESS, "LOCKED" warning logged, `abc` rejected (401).
-- [ ] Post-publish deploy by the real template id (see report).
+- [ ] Post-publish deploy: not run (publishing blocked by the workspace live-template limit).
 
 ## Open questions
 
